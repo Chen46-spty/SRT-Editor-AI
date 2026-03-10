@@ -1,0 +1,5 @@
+{
+  "name": "SRT Subtitle Editor",
+  "description": "A web application to create, edit, and download SRT subtitle files.",
+  "requestFramePermissions": []
+}
